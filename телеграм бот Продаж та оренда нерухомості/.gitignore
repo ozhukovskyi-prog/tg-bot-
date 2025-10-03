@@ -1,0 +1,22 @@
+# Visual Studio artifacts
+*.pdb
+*.obj
+*.exe
+*.dll
+*.suo
+*.user
+*.ncb
+*.opensdf
+*.sdf
+[Bb]in/
+[Oo]bj/
+
+# Python virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Logs and databases
+*.log
+*.sqlite3
